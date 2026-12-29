@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At length one the modulus one is available, since there is no pair of distinct indices.",
+      "clause": "positive",
+      "conclusion": "The least element is selected from exactly the positive candidates that separate the prefix.",
+      "definitions": "The admissibility predicate conjoins positivity with separation on the finite prefix.",
+      "dependencies": "The dependency is the order on natural numbers together with the integer cast of the modulus.",
+      "hypotheses": "An admissible modulus is at least one, so integer congruence uses a nonzero modulus.",
+      "nonvacuity": "The base-three triple separates at modulus five, which passes strict positivity.",
+      "quantifiers": "Every candidate modulus ranges over the natural numbers before imposing strict positivity.",
+      "scope_and_credit": "Sun uses a positive candidate modulus in the shared definition on line six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length one there is no increasing pair. At length two the unique pair uses one and two.",
+      "clause": "pairs",
+      "conclusion": "For every actual pair, the predicate excludes equality of residues at the given modulus.",
+      "definitions": "Each unordered pair in the interval is represented once in increasing order.",
+      "dependencies": "The reduction to increasing pairs uses symmetry of integer congruence.",
+      "hypotheses": "The smaller index is at least one and the larger index is at most the selected length.",
+      "nonvacuity": "The two terms at base three differ at modulus three, so the one-pair case is realizable.",
+      "quantifiers": "Both indices are universally quantified natural numbers with order restrictions applied inside the predicate.",
+      "scope_and_credit": "The prefix indices come directly from the shared source definition on line six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At base three and length three, the residues at modulus five are two, one and four.",
+      "clause": "residues",
+      "conclusion": "Noncongruence is the separation condition for the pair, with no relaxation to distinct integer values alone.",
+      "definitions": "Lean integer modular equivalence compares two signed powered terms after multiplication by two.",
+      "dependencies": "The test uses integer modular equivalence with the natural modulus cast to an integer.",
+      "hypotheses": "The strict positivity guard precedes the pairwise modular comparisons.",
+      "nonvacuity": "At modulus three two of those three terms coincide, so the predicate rejects a genuinely failing candidate.",
+      "quantifiers": "The noncongruence test is required for each increasing pair at the fixed candidate modulus.",
+      "scope_and_credit": "The source retains comparison after doubling in the shared definition, including for even moduli.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For the triple at base three, checking moduli one through four rules them out and five succeeds.",
+      "clause": "minimum",
+      "conclusion": "The result denotes the exact minimum among all separators, including composite candidates.",
+      "definitions": "The least-element predicate requires membership and comparison with every member.",
+      "dependencies": "Uniqueness uses antisymmetry in the natural order and existence uses well-ordering of a nonempty set.",
+      "hypotheses": "A candidate must satisfy both the positivity test and the entire pairwise modular condition.",
+      "nonvacuity": "Admissible bases have absolute value at least three, hence a modulus larger than every nonzero pairwise difference separates the finite prefix.",
+      "quantifiers": "All positive separating candidates enter the comparison at each fixed base and length.",
+      "scope_and_credit": "Sun's least positive modulus is the shared definition in revision seventeen, line six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index one the exponent is zero and the term is two. At base negative three the next term is negative six.",
+      "clause": "terms",
+      "conclusion": "The target compares the same doubled powers as the source, including signed values for negative bases.",
+      "definitions": "Natural division by two is exact because the two consecutive factors have even product.",
+      "dependencies": "The terms use natural-index arithmetic, integer powers and an integer outer multiplier.",
+      "hypotheses": "The index restriction starts at one and the factor two multiplies the power after exponentiation.",
+      "nonvacuity": "For any admitted base the absolute values strictly grow with the increasing triangular exponents.",
+      "quantifiers": "The signed base is fixed for the selected prefix and the index runs over its positive natural positions.",
+      "scope_and_credit": "The doubled powers appear on line six. The related A392732 uses undoubled terms.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both three and negative three lie in the stated domain. The second terms have opposite signs.",
+      "clause": "sign",
+      "conclusion": "The claim retains the entire union of the two classes with the same sign-dependent sequence.",
+      "definitions": "The two integer congruence classes are represented by three and negative three modulo eight.",
+      "dependencies": "The source classes use signed integer congruence. Index and modulus remain natural numbers.",
+      "hypotheses": "The disjunction admits negative as well as positive bases and forces absolute value at least three.",
+      "nonvacuity": "For negative three at length three the terms are two, negative six and negative fifty-four and the first separator is five.",
+      "quantifiers": "The theorem universally quantifies the signed integer base before making the length-dependent claim.",
+      "scope_and_credit": "The base restrictions come from revision seventeen, line six. Only positive lengths select a minimum.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length one the sequence is forced to have value one. The index-zero choice does not matter at infinity.",
+      "clause": "all",
+      "conclusion": "The function witnessing the limit cannot choose a nonleast separator at any positive index.",
+      "definitions": "The sequence terms at positive indices are precisely the least separating moduli.",
+      "dependencies": "Well-ordering gives each least element and uniqueness fixes the function on positive indices.",
+      "hypotheses": "The positivity condition on the index leaves the auxiliary index zero free.",
+      "nonvacuity": "Strictly growing term magnitudes guarantee finite least separators at every positive length.",
+      "quantifiers": "A single moduli sequence is chosen after the base, then every positive natural length is checked.",
+      "scope_and_credit": "Line six defines the minima for all positive lengths and line eight takes their asymptotic ratio.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At length three the ratio is five thirds; at zero the value is irrelevant for convergence.",
+      "clause": "quotient",
+      "conclusion": "The convergence concerns the real ratio of the exact minimum to the current prefix length.",
+      "definitions": "The selected modulus and the natural index are both interpreted as real numbers before division.",
+      "dependencies": "Natural-to-real coercion and real division implement the source ratio.",
+      "hypotheses": "The assigned minima constrain every positive index, where the real denominator is nonzero.",
+      "nonvacuity": "Infinitely many positive indices give well-defined real quotients, so the tail is genuine.",
+      "quantifiers": "The function passed to the convergence predicate evaluates the quotient at each natural index.",
+      "scope_and_credit": "The quotient is precisely the least-modulus growth ratio posed by Sun in line eight.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A different choice of the value at the auxiliary index zero leaves the same at-top limit.",
+      "clause": "limit",
+      "conclusion": "The tail converges to real four without an additional uniformity requirement across different bases.",
+      "definitions": "The limit is specified by the at-top filter on naturals and the neighborhood filter of real four.",
+      "dependencies": "The formal dependency is filter convergence into real neighborhoods of the given value.",
+      "hypotheses": "Uniqueness of the minima fixes the ratio at every positive index used in the tail.",
+      "nonvacuity": "The positive natural numbers are unbounded, so this convergence statement has a nonempty tail at every cutoff.",
+      "quantifiers": "The base is fixed before testing convergence as the natural index tends to infinity.",
+      "scope_and_credit": "Sun's limiting question is in revision seventeen, line eight.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "fc25e5fb4c4f49babead1778074b2025177bab29d690f971b6a58b7e93d8c77f",
+  "repository": "lean4human/L4H-20261229-194459-4CD0-SunDoubledTriangularPowersLimit",
+  "reviewer_operation": "site-review-jUJcchO4PAnFl8gpo-G8007iYj4MZqBudkY0OkzB_FI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared source lines six through eight, both public language versions and the full Lean file. The function has the uniquely determined minimum on the whole positive domain. The fixed-base real limit at infinity is unchanged by extending that function arbitrarily at zero.",
+  "source_digest": "e47c6ca836c4d03f696e7a656cf4282f427a0aee3201f1dac5cf9320c2c52a00",
+  "target_id": "proposition"
+}
