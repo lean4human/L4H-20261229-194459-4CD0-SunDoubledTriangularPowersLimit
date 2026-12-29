@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "956278b3888852a649f387bf3a0387b79cf4b402e8c4088ad8a2779d67c33054",
-      "source": {
-        "revision": "ce9dd5c5c432654bb064553c0f85d53bf10a24cf",
-        "path": "README.md",
-        "sha256": "e47c6ca836c4d03f696e7a656cf4282f427a0aee3201f1dac5cf9320c2c52a00",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A392775, revision seventeen, lines six through eight, part two on the asymptotic ratio.",
-        "prior_credit": "Zhi-Wei Sun introduced the limiting ratio as part two in revision seven of OEIS A392775 on January 22, 2026."
-      },
       "reading": {
         "en": {
           "statement": "Let $c$ be an integer with $c\\equiv 3\\pmod 8$ or $c\\equiv -3\\pmod 8$. For integers $k\\ge1$ define $T_k=k(k-1)/2$ and $u_k=2c^{T_k}$. For each positive integer $n$, let $m(c,n)$ be the least positive integer $m$ for which $u_1,\\ldots,u_n$ are pairwise incongruent modulo $m$.\n\nFor each fixed such $c$, is it true that\n$$\\lim_{n\\to\\infty}\\frac{m(c,n)}{n}=4\\,?$$",
@@ -35,7 +23,43 @@
           "title": "以三角数为指数的幂加倍后的最小区分模数的渐近增长",
           "value": "这个极限对完整的最小模数序列作出定量预测，也包括相邻项相等的情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The base is fixed before the limit. The term assigned to index zero is immaterial for convergence at infinity.",
+        "correspondence": {
+          "conclusion": "The sequence of exact minima divided by the corresponding lengths converges to four.",
+          "correspondence": "The product of consecutive indices is even, so natural division by two gives the triangular exponent exactly. Multiplication by two is outside the power. The first term uses exponent zero. Congruence is over integers. A least element must separate the prefix and be no greater than any other positive separator. At each length there is at most one minimum.",
+          "definitions": "Take any signed integer base congruent to three or negative three modulo eight. Test all positive moduli and all increasing pairs of indices.",
+          "hypotheses": "Fix each admissible base separately. The length tends to infinity through the positive integers.",
+          "reviewer": "site-review-jUJcchO4PAnFl8gpo-G8007iYj4MZqBudkY0OkzB_FI",
+          "scope": "The base is fixed before the limit. The term assigned to index zero is immaterial for convergence at infinity.",
+          "source_statement": "Let $c$ be an integer with $c\\equiv 3\\pmod 8$ or $c\\equiv -3\\pmod 8$. For integers $k\\ge1$ define $T_k=k(k-1)/2$ and $u_k=2c^{T_k}$. For each positive integer $n$, let $m(c,n)$ be the least positive integer $m$ for which $u_1,\\ldots,u_n$ are pairwise incongruent modulo $m$.\n\nFor each fixed such $c$, is it true that\n$$\\lim_{n\\to\\infty}\\frac{m(c,n)}{n}=4\\,?$$"
+        },
+        "dependencies": "Integer powers, integer congruence, least elements of subsets of natural numbers, primality and real limits.",
+        "domains": "Take any signed integer base congruent to three or negative three modulo eight. Test all positive moduli and all increasing pairs of indices.",
+        "evidence": {
+          "audit_sha256": "406c122636a62ba7fbe83d1c481c966eb6755314e85e84aea042aa93b568ae26",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fc25e5fb4c4f49babead1778074b2025177bab29d690f971b6a58b7e93d8c77f"
+        },
+        "nonvacuity": "At base three the first three terms are two, six and fifty four. They have distinct residues modulo five.",
+        "preparer": "site-publication-ce9dd5c5c432654bb064553c0f85d53bf10a24cf",
+        "reviewer": "site-review-jUJcchO4PAnFl8gpo-G8007iYj4MZqBudkY0OkzB_FI",
+        "source_sha256": "e47c6ca836c4d03f696e7a656cf4282f427a0aee3201f1dac5cf9320c2c52a00",
+        "target_digest": "956278b3888852a649f387bf3a0387b79cf4b402e8c4088ad8a2779d67c33054"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A392775, revision seventeen, lines six through eight, part two on the asymptotic ratio.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun introduced the limiting ratio as part two in revision seven of OEIS A392775 on January 22, 2026.",
+        "revision": "ce9dd5c5c432654bb064553c0f85d53bf10a24cf",
+        "sha256": "e47c6ca836c4d03f696e7a656cf4282f427a0aee3201f1dac5cf9320c2c52a00"
+      },
+      "state": "ready",
+      "target_digest": "956278b3888852a649f387bf3a0387b79cf4b402e8c4088ad8a2779d67c33054"
     }
   }
 }
