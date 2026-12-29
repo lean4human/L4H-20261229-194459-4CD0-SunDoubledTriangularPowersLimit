@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261229-194459-4CD0-SunDoubledTriangularPowersLimit",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "956278b3888852a649f387bf3a0387b79cf4b402e8c4088ad8a2779d67c33054",
+      "source": {
+        "revision": "ce9dd5c5c432654bb064553c0f85d53bf10a24cf",
+        "path": "README.md",
+        "sha256": "e47c6ca836c4d03f696e7a656cf4282f427a0aee3201f1dac5cf9320c2c52a00",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A392775, revision seventeen, lines six through eight, part two on the asymptotic ratio.",
+        "prior_credit": "Zhi-Wei Sun introduced the limiting ratio as part two in revision seven of OEIS A392775 on January 22, 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $c$ be an integer with $c\\equiv 3\\pmod 8$ or $c\\equiv -3\\pmod 8$. For integers $k\\ge1$ define $T_k=k(k-1)/2$ and $u_k=2c^{T_k}$. For each positive integer $n$, let $m(c,n)$ be the least positive integer $m$ for which $u_1,\\ldots,u_n$ are pairwise incongruent modulo $m$.\n\nFor each fixed such $c$, is it true that\n$$\\lim_{n\\to\\infty}\\frac{m(c,n)}{n}=4\\,?$$",
+          "title": "Asymptotic growth of least moduli separating doubled powers with triangular exponents",
+          "value": "The proposed limit makes a precise prediction about the whole sequence of minima, including lengths where successive values coincide."
+        },
+        "zh": {
+          "statement": "设整数 $c$ 满足 $c\\equiv 3\\pmod 8$ 或 $c\\equiv -3\\pmod 8$。对整数 $k\\ge1$，令 $T_k=k(k-1)/2$，$u_k=2c^{T_k}$。对每个正整数 $n$，记 $m(c,n)$ 为使 $u_1,\\ldots,u_n$ 模 $m$ 两两不同余的最小正整数 $m$。\n\n对每个固定的上述整数 $c$，是否有\n$$\\lim_{n\\to\\infty}\\frac{m(c,n)}{n}=4\\,?$$",
+          "title": "以三角数为指数的幂加倍后的最小区分模数的渐近增长",
+          "value": "这个极限对完整的最小模数序列作出定量预测，也包括相邻项相等的情形。"
+        }
+      }
+    }
+  }
 }
